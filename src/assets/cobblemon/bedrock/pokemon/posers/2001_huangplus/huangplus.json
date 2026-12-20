@@ -1,0 +1,164 @@
+{
+  "rootBone": "huangplus",
+  "portraitScale": 2.3,
+  "portraitTranslation": [0, 1.1, 0],
+  "firstPersonCameraOffset": {
+    "seat_1": [0, 0.45, 0]
+  },
+  "thirdPersonCameraOffset": {
+    "seat_1": [0, 0.4, 0.5],
+    "seat_1_reverse": [0, 0.4, 0.5]
+  },
+  "thirdPersonCameraOffsetNoViewBobbing": {
+    "seat_1": [0, 0.4, 0.5],
+    "seat_1_reverse": [0, 0.4, 0.5]
+  },
+  "profileScale": 0.79,
+  "profileTranslation": [0, 0, 0],
+  "profileSummaryScale": 0.63,
+  "profileSummaryTranslation": [0, 0.77, 0],
+  "animations": {
+    "cry": "q.bedrock_primary('huangplus', 'cry', q.curve('one'))",
+    "recoil": "q.bedrock_primary('huangplus', 'recoil', q.curve('one'))",
+    "faint": "q.bedrock_primary('huangplus', 'faint', q.curve('one'))",
+    "physical": "q.bedrock_primary('huangplus', 'slash', q.curve('one'))",
+    "behemothblade": "q.bedrock_primary('huangplus', 'slash', q.curve('one'))",
+    "sacredsword": "q.bedrock_primary('huangplus', 'slash', q.curve('one'))",
+    "slash": "q.bedrock_primary('huangplus', 'slash', q.curve('one'))",
+    "solarblade": "q.bedrock_primary('huangplus', 'slash', q.curve('one'))",
+    "cut": "q.bedrock_primary('huangplus', 'slash', q.curve('one'))",
+    "airslash": "q.bedrock_primary('huangplus', 'slash', q.curve('one'))",
+    "psychocut": "q.bedrock_primary('huangplus', 'slash', q.curve('one'))",
+    "special": "q.bedrock_primary('huangplus', 'charge', q.curve('one'))",
+    "status": "q.bedrock_primary('huangplus', 'charge', q.curve('one'))",
+    "doubleteam": "q.bedrock_primary('huangplus', 'charge', q.curve('one'))",
+    "swordsdance": "q.bedrock_primary('huangplus', 'sword_dance', q.curve('one'))",
+    "earthquake": "q.bedrock_primary('huangplus', 'slam', q.curve('one'))",
+    "precipiceblades": "q.bedrock_primary('huangplus', 'slam', q.curve('one'))",
+    "stompingtantrum": "q.bedrock_primary('huangplus', 'slam', q.curve('one'))",
+    "bulldoze": "q.bedrock_primary('huangplus', 'slam', q.curve('one'))",
+    "hammerarm": "q.bedrock_primary('huangplus', 'slam', q.curve('one'))",
+    "heatcrash": "q.bedrock_primary('huangplus', 'slam', q.curve('one'))",
+    "heavyslam": "q.bedrock_primary('huangplus', 'slam', q.curve('one'))",
+    "bodypress": "q.bedrock_primary('huangplus', 'slam', q.curve('one'))",
+    "bodyslam": "q.bedrock_primary('huangplus', 'slam', q.curve('one'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('huangplus', 'battle_idle')"
+      ],
+      "isBattle": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('huangplus', 'battle_cry', q.curve('one'))"
+      }
+    },
+    "carry-jump": {
+      "poseTypes": [
+        "STAND",
+        "WALK",
+        "FLOAT",
+        "SWIM"
+      ],
+      "isBattle": false,
+      "condition": "q.has_entity && q.is_ridden && q.in_air",
+      "animations": [
+        "q.bedrock('huangplus', 'carry_jump')"
+      ],
+      "transformTicks": 3,
+      "transformToTicks": 3
+    },
+    "carry-run": {
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "isBattle": false,
+      "condition": "q.has_entity && q.is_ridden && !q.in_air && q.is_sprinting",
+      "animations": [
+        "q.bedrock('huangplus', 'carry_run')"
+      ],
+      "transformTicks": 3,
+      "transformToTicks": 3
+    },
+    "carry-walk": {
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "isBattle": false,
+      "condition": "q.has_entity && q.is_ridden && !q.in_air && !q.is_sprinting",
+      "animations": [
+        "q.bedrock('huangplus', 'carry_walk')"
+      ],
+      "transformTicks": 3,
+      "transformToTicks": 3
+    },
+    "carry-idle": {
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "isBattle": false,
+      "condition": "q.has_entity && q.is_ridden && !q.in_air",
+      "animations": [
+        "q.bedrock('huangplus', 'carry_idle')"
+      ],
+      "transformTicks": 3,
+      "transformToTicks": 3
+    },
+    "standing": {
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('huangplus', 'ground_idle')"
+      ],
+      "isBattle": false,
+      "condition": "!q.has_entity || !q.is_ridden",
+      "transitions": {
+        "battle-standing": "q.bedrock_primary('huangplus', 'draw', q.curve('one'))"
+      }
+    },
+    "display": {
+      "poseTypes": [
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('huangplus', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('huangplus', 'travel')"
+      ],
+      "condition": "!q.has_entity || !q.is_ridden",
+      "transitions": {
+        "battle-standing": "q.bedrock_primary('huangplus', 'draw', q.curve('one'))"
+      }
+    },
+    "sleep": {
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "animations": [
+        "q.bedrock('huangplus', 'sleep')"
+      ]
+    }
+  }
+}

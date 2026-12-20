@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "huangplus.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["SpeciesConfigMixin", "WalkSpeedMixin", "SpeciesFieldsMixin", "AbilityRefresh"],
+  "injectors": { "defaultRequire": 1 }
+}

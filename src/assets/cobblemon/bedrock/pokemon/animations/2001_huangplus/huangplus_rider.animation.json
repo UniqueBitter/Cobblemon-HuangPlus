@@ -1,0 +1,28 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.huangplus_rider.carry": {
+      "loop": "hold_on_last_frame",
+      "bones": {
+        "body": {
+          "position": [0, -10, 0]
+        },
+        "head": {
+          "rotation": [10, 69, 22]
+        },
+        "arm_left": {
+          "rotation": [-24, 42, 6]
+        },
+        "arm_right": {
+          "rotation": [-13, -18, -2]
+        },
+        "leg_left": {
+          "rotation": [-53, -3, 0]
+        },
+        "leg_right": {
+          "rotation": [-43, 3, 0]
+        }
+      }
+    }
+  }
+}

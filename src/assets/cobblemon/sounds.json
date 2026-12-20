@@ -1,0 +1,27 @@
+{
+  "pokemon.huangplus.ambient": {
+    "sounds": ["cobblemon:pokemon/huangplus/idle"]
+  },
+  "pokemon.huangplus.cry": {
+    "sounds": [{"name":"cobblemon:pokemon/huangplus/send_out","volume":0.82}]
+  },
+  "pokemon.huangplus.recall": {
+    "sounds": [{"name":"cobblemon:pokemon/huangplus/recall","volume":0.75}]
+  },
+  "pokemon.huangplus.faint": {
+    "sounds": [{"name":"cobblemon:pokemon/huangplus/faint","volume":0.9}]
+  },
+  "pokemon.huangplus.attack": {
+    "sounds": [
+      {"name":"cobblemon:pokemon/huangplus/quick","weight":1},
+      {"name":"cobblemon:pokemon/huangplus/edge","weight":1},
+      {"name":"cobblemon:pokemon/huangplus/cleave","weight":1}
+    ]
+  },
+  "pokemon.huangplus.slam": {
+    "sounds": [{"name":"cobblemon:pokemon/huangplus/slam","volume":0.93}]
+  },
+  "pokemon.huangplus.charge": {
+    "sounds": [{"name":"cobblemon:pokemon/huangplus/charge","volume":0.86}]
+  }
+}

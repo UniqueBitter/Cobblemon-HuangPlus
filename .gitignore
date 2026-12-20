@@ -1,0 +1,26 @@
+# 开发工具和本地缓存
+.idea/
+.vscode/
+*.iml
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+.env
+.env.*
+*.tmp
+*.pending
+*.replaced
+Thumbs.db
+.DS_Store
+
+# 只保留当前安装包、配置示例、可编辑模型和音效生成脚本
+/build/*
+!/build/huangplus-1.5.1+1.21.1.jar
+!/build/huangplus.json
+!/build/Huang_Plus-1.4.0.bbmodel
+!/build/sfx-preview/
+/build/sfx-preview/*
+!/build/sfx-preview/work/
+/build/sfx-preview/work/*
+!/build/sfx-preview/work/*.py

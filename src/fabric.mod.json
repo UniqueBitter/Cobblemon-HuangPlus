@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "huangplus",
+  "version": "1.5.1",
+  "name": "Huang_Plus",
+  "description": "为方块宝可梦添加地面与钢属性的人形宝可梦 Huang_Plus。",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["huangplus.HuangPlus"],
+    "client": ["huangplus.client.HuangSoundClient"]
+  },
+  "mixins": [
+    "huangplus.mixins.json",
+    { "config": "huangplus.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "java": ">=21",
+    "minecraft": "1.21.1",
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "cobblemon": ">=1.8.3 <1.9.0"
+  }
+}

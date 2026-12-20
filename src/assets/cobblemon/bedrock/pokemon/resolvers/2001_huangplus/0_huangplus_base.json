@@ -1,0 +1,17 @@
+{
+  "species": "cobblemon:huangplus",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "model": "cobblemon:huangplus.geo",
+      "poser": "cobblemon:huangplus",
+      "texture": "cobblemon:textures/pokemon/2001_huangplus/huangplus_atlas.png",
+      "layers": []
+    },
+    {
+      "aspects": ["shiny"],
+      "texture": "cobblemon:textures/pokemon/2001_huangplus/huangplus_shiny_atlas.png"
+    }
+  ]
+}

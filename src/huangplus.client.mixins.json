@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "huangplus.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MoveTileMixin", "MoveSelectionMixin", "AutoTargetMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

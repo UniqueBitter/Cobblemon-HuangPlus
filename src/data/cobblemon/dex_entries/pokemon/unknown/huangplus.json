@@ -1,0 +1,10 @@
+{
+  "id": "cobblemon:huangplus",
+  "speciesId": "cobblemon:huangplus",
+  "conditionAspects": [],
+  "displayAspects": [],
+  "forms": [
+    { "displayForm": "Normal", "unlockForms": ["Normal"] }
+  ],
+  "variations": []
+}
