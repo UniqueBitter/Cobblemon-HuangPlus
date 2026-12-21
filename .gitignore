@@ -16,7 +16,7 @@ Thumbs.db
 
 # 只保留当前安装包、配置示例、可编辑模型和音效生成脚本
 /build/*
-!/build/huangplus-1.5.1+1.21.1.jar
+!/build/huangplus-1.5.2+1.21.1.jar
 !/build/huangplus.json
 !/build/Huang_Plus-1.4.0.bbmodel
 !/build/sfx-preview/

@@ -2,11 +2,11 @@
 
 适用于「宝可梦：畴锋」的 Fabric 附属模组，按 Minecraft 1.21.1、Fabric API 和 Cobblemon 1.8.3 制作。模组直接提供物种数据和客户端资源，不修改本体。
 
-[下载 1.5.1 模组](build/huangplus-1.5.1+1.21.1.jar?raw=true) · [中文配置示例](build/huangplus.json) · [Blockbench 工程](build/Huang_Plus-1.4.0.bbmodel?raw=true) · [招式表](招式表.csv)
+[下载 1.5.2 模组](build/huangplus-1.5.2+1.21.1.jar?raw=true) · [中文配置示例](build/huangplus.json) · [Blockbench 工程](build/Huang_Plus-1.4.0.bbmodel?raw=true) · [招式表](招式表.csv)
 
 ## 安装与获取
 
-关闭游戏后，将 `build/huangplus-1.5.1+1.21.1.jar` 放入实例的 `mods` 目录。联机时建议服务端和每位玩家的客户端安装同一版本，启动后生效。升级时移除旧版附属模组，保留 Cobblemon 本体。
+关闭游戏后，将 `build/huangplus-1.5.2+1.21.1.jar` 放入实例的 `mods` 目录。联机时建议服务端和每位玩家的客户端安装同一版本，启动后生效。升级时移除旧版附属模组，保留 Cobblemon 本体。
 
 本机客户端目录为 `D:\MC\snow\.minecraft\versions\宝可梦：畴锋\mods`。
 
@@ -64,6 +64,8 @@
 在平地选中队伍里的 Huang_Plus，按 `R` 放出。非战斗状态下，空手靠近并按住左 Shift 右键点击她，在交互菜单选「骑乘」。现有个体可以继续使用，无需鞍具。使用 WASD 移动、左 Ctrl 冲刺、空格跳跃。按 F5 切换视角，选中同一只后再按 R 下马。以上为畴锋当前键位。
 
 普通和闪光形态均开放一个地面座位。她的模型比例由 0.95 调整至 1.19，约高 2.4 格，碰撞箱随本体缩放，建议走净高至少三格的通道。玩家保持原本大小和皮肤。右臂托背、左臂托腿，乘客跟随胸腔上的 `seat_1` 定位点，乘客横坐动作在 `huangplus_rider.animation.json`。
+
+1.5.2 将公主抱时的 22° 头部侧倾限制在骑手本次渲染内。画完骑手就恢复头部和帽子外层，避免下车后或画其他玩家时仍然歪头。联机时需要更新各自的客户端并重启游戏，`/huangplus reload` 只重读物种配置。
 
 运行 `python -B tools/carry_preview.py --video --size 640` 可离线预览。示范借用另一套皮肤扮演乘客，跳跃轨迹和镜头为演示值。加 `--shiny` 可交换皮肤。
 

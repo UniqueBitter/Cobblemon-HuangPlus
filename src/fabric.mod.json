@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "huangplus",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "name": "Huang_Plus",
   "description": "为方块宝可梦添加地面与钢属性的人形宝可梦 Huang_Plus。",
   "environment": "*",
